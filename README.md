@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Nallely Yonca 👋
 
-<!--
-**NellyYonca/NellyYonca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Intelligence Specialist | Data Science & Data Engineering | AI Engineering**
 
-Here are some ideas to get you started:
+Especialista en Business Intelligence en Zurich Insurance desde 2018, con maestría en Ingeniería Orientada en Ciencia de Datos por la Universidad del Valle de México e Ingeniería en Sistemas Computacionales por la Universidad Tecnológica de México.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Trabajo con datos de principio a fin: ingeniería y modelado de datos, análisis y visualización para negocio. Ahora estoy construyendo mi portafolio en **Ingeniería de IA**, aplicando esa base a soluciones de IA aplicada listas para producción.
+
+### 🛠️ Stack
+Python · SQL · Databricks · Azure · Power BI
+
+### 🚀 Ruta de proyectos de IA
+- [ ] **Asistente RAG sobre documentos** — preguntas en lenguaje natural con respuestas que citan sus fuentes (Python + Azure).
+- [ ] **Agente de BI text-to-SQL** — preguntar en español y obtener la consulta SQL, la tabla y la gráfica.
+- [ ] **Pipeline Lakehouse + ML en Databricks** — ingesta, transformación, modelo predictivo y visualización en Power BI.
+- [ ] **API de predicción con MLOps básico** — modelo servido con FastAPI, pruebas y monitoreo.
+
+### 📚 Antecedente
+- [LabsDataScience](https://github.com/NellyYonca/LabsDataScience) — notebooks de ciencia de datos.
+
+### 🔗 Conecta conmigo
+- LinkedIn: https://www.linkedin.com/in/nallely-yonca
