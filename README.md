@@ -11,7 +11,7 @@ Python · SQL · Databricks · Azure · Power BI
 
 ### 🚀 Ruta de proyectos de IA
 - [ ] **Asistente RAG sobre documentos** — preguntas en lenguaje natural con respuestas que citan sus fuentes (Python + Azure).
-- [ ] **Agente de BI text-to-SQL** — preguntar en español y obtener la consulta SQL, la tabla y la gráfica.
+- [x] **Agente de BI text-to-SQL** — preguntar en español y obtener la consulta SQL, la tabla y la gráfica. [Ver proyecto](https://github.com/NellyYonca/bi-text-to-sql-agent)
 - [ ] **Pipeline Lakehouse + ML en Databricks** — ingesta, transformación, modelo predictivo y visualización en Power BI.
 - [ ] **API de predicción con MLOps básico** — modelo servido con FastAPI, pruebas y monitoreo.
 
